@@ -1,4 +1,4 @@
-# proj_sel
+# mail-ui-automation
 
 Selenium-based UI test automation framework for email services, built with Python and the Page Object Model (POM) design pattern.
 
@@ -38,7 +38,7 @@ UKRNET_PASSWORD=your_password
 ## Project Structure
 
 ```
-proj_sel/
+mail-ui-automation/
 ├── config/
 │   └── config.py               # URLs, timeouts, chromedriver path
 ├── data/
